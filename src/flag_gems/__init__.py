@@ -1,3 +1,4 @@
+from flag_gems.ops.conv_transpose2d import conv_transpose2d
 # ruff: noqa: F405
 import warnings
 
@@ -159,6 +160,8 @@ _FULL_CONFIG = (
     ("conv3d", conv3d),
     ("conv3d.padding", conv3d),
     ("conv_transpose1d", conv_transpose1d),
+    ("conv_transpose2d", conv_transpose2d),
+    ("conv_transpose2d.input", conv_transpose2d),
     (
         "copy_",
         copy_,
